@@ -22,7 +22,7 @@ const projectList = [
     technologies: ['Next.js', 'Cloudinary', 'React', 'Tailwind CSS'],
     categories: ['E-commerce', 'Full-Stack'],
     github: 'https://github.com/ALIRAZA4278/Cray-stuff',
-    live: 'https://cray-stuff.vercel.app/',
+    live: 'https://cray-stuff.netlify.app/',
     featured: true,
     type: 'Personal'
   },
@@ -275,11 +275,11 @@ const projectList = [
 ];
 
 // Within each group, sites on their own domain come first, then projects with
-// no live link, then .vercel.app links. sort() is stable, so the order above
+// no live link, then free hosting links (.vercel.app, .netlify.app). sort() is stable, so the order above
 // is kept inside each tier.
 const linkTier = (project) => {
   if (!project.live || project.live === '#') return 1;
-  return /\.vercel\.app/i.test(project.live) ? 2 : 0;
+  return /\.(vercel|netlify)\.app/i.test(project.live) ? 2 : 0;
 };
 const byLinkTier = (list) => [...list].sort((a, b) => linkTier(a) - linkTier(b));
 

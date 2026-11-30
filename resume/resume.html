@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ali Raza - Resume</title>
+<style>
+  @page { size: A4; margin: 0; }
+  :root { --accent: #1f3b73; --text: #1a1a1a; --muted: #5b5f66; --rule: #c9d1e0; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; color: var(--text); background: #fff;
+    font-family: 'Segoe UI', Calibri, Arial, sans-serif; font-size: 9.6pt; line-height: 1.38;
+  }
+  a { color: inherit; text-decoration: none; }
+  .page { padding: 11mm 13mm 10mm; }
+
+  /* header band */
+  header { border-bottom: 2px solid var(--accent); padding-bottom: 9px; }
+  .name { margin: 0; font-size: 25pt; font-weight: 700; letter-spacing: 0.3px; line-height: 1.05; color: #111; }
+  .title { margin: 3px 0 9px; font-size: 11.5pt; font-weight: 600; color: var(--accent); }
+  .contact { display: flex; flex-wrap: wrap; gap: 3px 18px; margin: 0 0 3px; padding: 0; list-style: none; font-size: 8.9pt; color: #2b2b2b; }
+  .contact li { display: inline-flex; align-items: center; gap: 5px; }
+  .contact svg { width: 10px; height: 10px; fill: var(--accent); flex: none; }
+
+  h2 {
+    display: flex; align-items: center; gap: 8px;
+    margin: 11px 0 5px; font-size: 10.4pt; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--accent);
+  }
+  h2::after { content: ""; flex: 1; height: 1px; background: var(--rule); }
+  p { margin: 0; }
+
+  .entry { margin-top: 6px; break-inside: avoid; }
+  .head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .head .role { font-weight: 700; font-size: 10.1pt; }
+  .head .org { color: var(--accent); font-weight: 600; }
+  .head .when { color: var(--muted); font-size: 8.9pt; white-space: nowrap; }
+  ul { margin: 2px 0 0; padding: 0 0 0 14px; list-style: disc; }
+  li.b { margin: 1.5px 0; padding-left: 1px; }
+  li.b::marker { color: var(--accent); font-size: 0.9em; }
+  .tech { color: var(--muted); font-style: italic; }
+
+  .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 18px; }
+  .project .head .role { font-size: 9.8pt; }
+  .project p { margin-top: 1px; }
+
+  .skills { display: grid; grid-template-columns: 150px 1fr; gap: 2px 10px; margin: 0; }
+  .skills dt { font-weight: 700; }
+  .skills dd { margin: 0; }
+  .muted { color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="page">
+
+<header>
+  <h1 class="name">Ali Raza</h1>
+  <p class="title">Software Engineer · Full-Stack &amp; AI Integration</p>
+  <ul class="contact">
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Karachi, Pakistan</li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><a href="tel:+923212865058">+92 321 2865058</a></li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5z"/></svg><a href="mailto:af912923@gmail.com">af912923@gmail.com</a></li>
+  </ul>
+  <ul class="contact">
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.9 6h-2.95a15.6 15.6 0 0 0-1.38-3.56A8 8 0 0 1 18.9 8zM12 4.04c.83 1.2 1.48 2.53 1.910 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14a8.2 8.2 0 0 1 0-4h3.38a16.5 16.5 0 0 0 0 4zm.82 2h2.95a15.6 15.6 0 0 0 1.38 3.56A8 8 0 0 1 5.08 16zm2.95-8H5.08a8 8 0 0 1 4.33-3.56A15.6 15.6 0 0 0 8.03 8zM12 19.960A14.1 14.1 0 0 1 10.09 16h3.82A14.1 14.1 0 0 1 12 19.96zM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4zm.25 5.56A15.6 15.6 0 0 0 15.97 16h2.95a8 8 0 0 1-4.33 3.56zM16.36 14a16.5 16.5 0 0 0 0-4h3.38a8.2 8.2 0 0 1 0 4z"/></svg><a href="https://ali--raza.vercel.app">ali--raza.vercel.app</a></li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.030 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg><a href="https://github.com/ALIRAZA4278">github.com/ALIRAZA4278</a></li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><a href="https://www.linkedin.com/in/ali-raza-4a5762282/">linkedin.com/in/ali-raza-4a5762282</a></li>
+  </ul>
+</header>
+
+<h2>Summary</h2>
+<p>
+  Software Engineer with 4+ years of experience building production web applications and AI-powered
+  products with Next.js, React, Node.js and PostgreSQL/MongoDB. Currently working on SaaS products at
+  <b>MS Capital Soft</b> and client projects at <b>The Social Hawks</b>, with freelance clients in the USA and
+  Australia since 2022.
+</p>
+
+<h2>Experience</h2>
+
+<div class="entry">
+  <div class="head">
+    <span><span class="role">Software Engineer</span> · <span class="org">MS Capital Soft</span></span>
+    <span class="when">2025 – Present · Karachi</span>
+  </div>
+  <ul>
+    <li class="b">Build and maintain three SaaS products: <b>Adspoke</b> (AI-generated video ads), <b>ActiveCalculator</b> (calculator builder for quotes and lead capture) and <b>Selvo</b> (customer support platform with live chat and an AI agent).</li>
+    <li class="b">Deliver features, bug fixes and performance improvements as part of an agile team.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="head">
+    <span><span class="role">Full Stack Developer</span> · <span class="org">The Social Hawks</span></span>
+    <span class="when">2025 – Present · Karachi</span>
+  </div>
+  <ul>
+    <li class="b">Take client projects from Figma design to deployment, including requirements gathering and client communication.</li>
+    <li class="b">Built <b>Connectiva</b>, a Swiss business directory and B2B marketplace with company listings, jobs, project requests and paid plans. <span class="tech">Next.js, PostgreSQL, PL/pgSQL</span></li>
+    <li class="b">Built <b>Mohit Computers</b>, an online store for used laptops with customer accounts and a Supabase admin dashboard, plus the Halwaiii and BlendWise websites.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="head">
+    <span><span class="role">Freelance Full Stack Developer</span> · <span class="org">Self-employed</span></span>
+    <span class="when">2022 – Present · Remote</span>
+  </div>
+  <ul>
+    <li class="b">Delivered websites for 5+ clients from brief to deployment, including <b>GracePoint Medical Staffing</b> and <b>Quality Care Senior Living</b> (Atlanta, USA) and <b>NDIS Beauty Collective</b> (Melbourne, Australia).</li>
+    <li class="b">Converted Figma designs into pixel-perfect, responsive, accessible sites with booking and contact flows.</li>
+  </ul>
+</div>
+
+<h2>Projects</h2>
+<div class="projects">
+  <div class="project">
+    <div class="head"><span class="role">HealthMate – AI Health Companion</span><span class="when">Saylani Hackathon</span></div>
+    <p>Gemini summarises medical reports in English and Roman Urdu, flags abnormal values and tracks vitals.</p>
+    <p class="tech">Next.js, Node.js, Express, MongoDB, Gemini AI, JWT</p>
+  </div>
+  <div class="project">
+    <div class="head"><span class="role">TaskFlow – AI Todo Platform</span><span class="when">Personal</span></div>
+    <p>AI chatbot with 13 tools on event-driven microservices, deployed to Kubernetes with CI/CD.</p>
+    <p class="tech">Next.js, FastAPI, OpenAI SDK, Kafka, PostgreSQL, Kubernetes</p>
+  </div>
+  <div class="project">
+    <div class="head"><span class="role">Secret Hour – E-commerce</span><span class="when">secrethour.pk</span></div>
+    <p>Gift store with a recommendation quiz, bundles, bank-transfer and COD payments and referrals.</p>
+    <p class="tech">Next.js, Supabase, PostgreSQL, Tailwind CSS</p>
+  </div>
+  <div class="project">
+    <div class="head"><span class="role">Cray Stuff – Vintage Marketplace</span><span class="when">cray-stuff.netlify.app</span></div>
+    <p>One-of-one clothing shop with make-an-offer, PLN/USD/EUR pricing and English/Polish versions.</p>
+    <p class="tech">Next.js, React, Cloudinary, Tailwind CSS</p>
+  </div>
+</div>
+
+<h2>Technical Skills</h2>
+<dl class="skills">
+  <dt>Languages</dt><dd>JavaScript (ES6+), TypeScript, Python, SQL, HTML, CSS</dd>
+  <dt>Frontend</dt><dd>React, Next.js, Tailwind CSS, Shadcn UI, Framer Motion</dd>
+  <dt>Backend &amp; Databases</dt><dd>Node.js, Express, FastAPI, REST APIs, JWT, Clerk, MongoDB, PostgreSQL, Supabase, Redis, Sanity CMS</dd>
+  <dt>AI</dt><dd>OpenAI API, Gemini AI, Claude AI, Dialogflow, Hugging Face</dd>
+  <dt>Tools</dt><dd>Git, GitHub, Postman, Kubernetes, Vercel, Figma</dd>
+</dl>
+
+<h2>Education &amp; Certifications</h2>
+<div class="entry">
+  <div class="head">
+    <span><span class="role">BS Computer Science</span> · <span class="org">Ziauddin University</span></span>
+    <span class="when">2025 – 2028 (expected) · Karachi</span>
+  </div>
+</div>
+<div class="entry">
+  <div class="head">
+    <span><span class="role">Web Development</span> · <span class="org">Saylani Mass IT Training</span></span>
+    <span class="when">Certified 2022</span>
+  </div>
+</div>
+<div class="entry">
+  <div class="head">
+    <span><span class="role">AI Chatbot Development</span> · <span class="org">Saylani Mass IT Training</span></span>
+    <span class="when">Certified 2023</span>
+  </div>
+</div>
+
+</div>
+</body>
+</html>
